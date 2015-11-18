@@ -1,6 +1,6 @@
 Welcome to the OpenMRS-translation wiki!
 
-![](<openmrs_logo.png>)
+![](https://github.com/ellak-monades-aristeias/OpenMRS-translation/blob/master/openmrs_logo.png)
 
 **Περιγραφή του έργου**
 -----------------------

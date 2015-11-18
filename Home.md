@@ -1,5 +1,5 @@
 Welcome to the OpenMRS-translation wiki!
-![image\_OpenMRS](<http://i.imgur.com/O3EHRyg.png>)
+
 
 **Περιγραφή του έργου**
 -----------------------
